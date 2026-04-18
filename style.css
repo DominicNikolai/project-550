@@ -1,6 +1,3 @@
-/* Reset and base styles */
-
-/* CSS Variables */
 :root {
   --electric-border-color: #dd8448;
   --electric-light-color: oklch(from var(--electric-border-color) l c h);
@@ -27,7 +24,6 @@ body {
   overflow: hidden;
 }
 
-/* Main container */
 .main-container {
   display: flex;
   flex-direction: column;
@@ -36,12 +32,10 @@ body {
   height: 100vh;
 }
 
-/* SVG positioning */
 .svg-container {
   position: absolute;
 }
 
-/* Card container */
 .card-container {
   padding: 2px;
   border-radius: 24px;
@@ -56,12 +50,10 @@ body {
     linear-gradient(to bottom, var(--color-neutral-900), var(--color-neutral-900));
 }
 
-/* Inner container */
 .inner-container {
   position: relative;
 }
 
-/* Border layers */
 .border-outer {
   border: 2px solid rgba(221, 132, 72, 0.5);
   border-radius: 24px;
@@ -79,7 +71,6 @@ body {
   filter: url(#turbulent-displace);
 }
 
-/* Glow effects */
 .glow-layer-1 {
   border: 2px solid rgba(221, 132, 72, 0.6);
   border-radius: 24px;
@@ -106,7 +97,6 @@ body {
   filter: blur(4px);
 }
 
-/* Overlay effects */
 .overlay-1 {
   position: absolute;
   width: 100%;
@@ -151,7 +141,6 @@ body {
   );
 }
 
-/* Background glow */
 .background-glow {
   position: absolute;
   width: 100%;
@@ -173,7 +162,6 @@ body {
   );
 }
 
-/* Content container */
 .content-container {
   position: absolute;
   top: 0;
@@ -186,7 +174,6 @@ body {
   flex-direction: column;
 }
 
-/* Content sections */
 .content-top {
   display: flex;
   flex-direction: column;
@@ -202,7 +189,6 @@ body {
   padding-top: 16px;
 }
 
-/* Scrollbar glass component */
 .scrollbar-glass {
   background:
     radial-gradient(
@@ -257,7 +243,6 @@ body {
   pointer-events: none;
 }
 
-/* Typography */
 .title {
   font-size: 36px;
   font-weight: 500;
@@ -268,7 +253,6 @@ body {
   opacity: 0.5;
 }
 
-/* Divider */
 .divider {
   margin-top: auto;
   border: none;
